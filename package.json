@@ -1,0 +1,31 @@
+{
+  "name": "deterministic-reels-studio",
+  "version": "0.1.0",
+  "description": "Deterministic frame(t) motion graphics & 3D vertical video studio powered by Playwright WebGL2, FFmpeg image2pipe, closed-form spring physics, and exact-frame procedural SFX.",
+  "type": "module",
+  "main": "lib/motion.js",
+  "scripts": {
+    "test": "node --test tests/motion.test.mjs",
+    "render": "node tools/render.mjs",
+    "contact-sheet": "node tools/contact-sheet.mjs"
+  },
+  "keywords": [
+    "motion-graphics",
+    "video-generation",
+    "deterministic",
+    "playwright",
+    "ffmpeg",
+    "threejs",
+    "vertical-video",
+    "procedural-audio"
+  ],
+  "author": "Fábio Sartori",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0",
+    "three": "^0.170.0"
+  }
+}
